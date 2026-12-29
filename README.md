@@ -1,3 +1,9 @@
+<p>
+  <a href="https://github.com/07essi/Vers-Spotify/releases/tag/v1.10.1"><img src="https://img.shields.io/github/v/release/07essi/Vers-Spotify?label=Vers-Spotify&style=flat-square" alt="Vers-Spotify Release"></a>
+  <a href="https://github.com/07essi/Vers-Spotify/blob/main/LICENSE"><img src="https://img.shields.io/github/license/07essi/Vers-Spotify?style=flat-square" alt="GPL-3.0 License"></a>
+  <a href="https://github.com/07essi/Vers-Spotify/blob/main/CHANGELOG.md"><img src="https://img.shields.io/badge/Changelog-v1.10.1-10b981?style=flat-square" alt="Changelog"></a>
+</p>
+
 > [!NOTE]
 > **Vers-Spotify (`com.music.vers`)** — Customized GPL-3.0 fork of [kushagrasinghx/BitChord](https://github.com/kushagrasinghx/BitChord) maintained by [@07essi](https://github.com/07essi).
 >

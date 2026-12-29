@@ -1,3 +1,17 @@
+> [!NOTE]
+> **Vers-Spotify (`com.music.vers`)** — Customized GPL-3.0 fork of [kushagrasinghx/BitChord](https://github.com/kushagrasinghx/BitChord) maintained by [@07essi](https://github.com/07essi).
+>
+> Key additions in this fork:
+> - **Package & Branding:** `com.music.vers` (`app/build.gradle.kts`) with custom 3D icon assets.
+> - **Native Rust Core:** `native/spotify-rust/` (`SpotifyRustBridge.kt`).
+> - **Discord Integration:** `DiscordVrStatus.kt`, `DiscordPresenceOptions.kt`, `DiscordGifConverter.kt`, and `SpotifyBroadcastBridge.kt`.
+> - **Spotify Sync & Sources:** `SpotifyReplaySync.kt`, `AppleMusicSource.kt`, and unit tests.
+> - **Security:** Signing keystores (`*.keystore`), `local.properties`, and `.env` files are excluded from source control.
+>
+> Licensed under **GPL-3.0** — full upstream credits below.
+
+---
+
 <div align="center">
 
 <br/>
